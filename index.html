@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>AR Tap to Place - p5.js</title>
+
+  <!-- p5 core -->
+  <script src="https://cdn.jsdelivr.net/npm/p5@1.9.3/lib/p5.js"></script>
+  <!-- p5 3D -->
+  <script src="https://cdn.jsdelivr.net/npm/p5@1.9.3/lib/addons/p5.sound.min.js"></script>
+
+  <style>
+    body {
+      margin: 0;
+      overflow: hidden;
+      background: #111;
+      font-family: sans-serif;
+    }
+
+    .ui {
+      position: fixed;
+      top: 10px;
+      left: 10px;
+      z-index: 10;
+    }
+
+    button {
+      padding: 8px 14px;
+      margin-right: 6px;
+      font-size: 14px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="ui">
+    <button onclick="selectModel('mouse')">Mouse</button>
+    <button onclick="selectModel('cat')">Cat</button>
+  </div>
+
+  <script src="sketch.js"></script>
+</body>
+</html>
